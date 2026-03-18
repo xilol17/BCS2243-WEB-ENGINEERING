@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    overflow: hidden;
+    border-bottom: 2px solid #ddd;
+}
+
+.navbar li {
+    float: left;
+}
+
+.navbar li a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar li a:hover {
+    color: #cde6c7;
+}
+
+.header-section {
+    background-image: url('images/FK4.png'); 
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 20px;
+    padding-bottom: 15px;
+}
+
+.header-section h1, .header-section h2 {
+    color: white;
+}
+
+.header-section hr {
+    border: 1px solid white;
+}
+
+.facts {
+    display: flex;
+    gap: 50px;
+    margin-top: 10px;
+}
+
+.fact-item {
+    padding: 10px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.fact-item h3 {
+    margin: 0;
+    padding-bottom: 15px;
+    font-size: 24px;
+}
+
+.fact-item p {
+    padding-top: 15px;
+    margin: 5px 0 0 0;
+}
+
+.programs-section {
+    background-color: #76cba9; 
+    padding: 30px;
+    color: #1a1a1a;
+}
+
+.programs-section h2 {
+    margin-top: 0;
+}
+
+.programs-section a {
+    text-decoration: underline;
+}
+
+.programs-section a:hover {
+    color: #000;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #fff;
+    font-size: 14px;
+}

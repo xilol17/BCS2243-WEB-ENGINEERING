@@ -1,0 +1,33 @@
+.header {
+    height: 110px;
+    background-image: url('images/bg-header.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.footer {
+    height: 110px;
+    background-image: url('images/bg-footer.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h1 {
+    border: 2px dotted red;
+    color: #008500;
+}
+
+.p1 {
+    border: 2px dotted red;
+    color: #2a1da3;
+}
+.p2 {
+    border: 2px double black;
+    font-weight: bold;
+}
+
+.p3 {
+    border: 2px dashed blue;
+    border-radius: 25px;
+    text-transform: capitalize; 
+}

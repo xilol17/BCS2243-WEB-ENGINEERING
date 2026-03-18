@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+}
+
+.profile {
+    text-align: center;
+    vertical-align: top;
+    padding: 0;
+    width: 150px;
+}
+
+.cv-table {
+    margin: 0 auto;
+    border-collapse: collapse; 
+    border: 2px solid #a4c639;
+}
+
+.cv-table .sm-head{
+    font-weight: bold;
+    background-color: #eaefd4;
+}
+
+.cv-table th{
+    background-color: #a8c843;
+    color: #eef8c8;
+    text-align: center;
+}
+
+.hobby-list {
+    list-style-type: " ❄ ";
+}
